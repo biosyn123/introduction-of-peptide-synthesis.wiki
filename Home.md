@@ -1,4 +1,4 @@
-# Welcome to the introduction-of-peptide-synthesis wiki!
+# Welcome to the introduction of peptide synthesis wiki!
 Be it engineering or medical science technology is everywhere. It has entered into every sphere of our lives. It is
 important to note that technology has helped us in finding a way to major innovations in medical science and one of
 them is [Peptide Synthesis](http://www.biosyn.com/peptide-synthesis.aspx). The introduction of [Custom Peptide Synthesis](http://www.biosyn.com/peptide-synthesis.aspx) is one of the biggest contributions
